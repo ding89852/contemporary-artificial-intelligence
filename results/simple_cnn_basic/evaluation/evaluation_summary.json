@@ -1,0 +1,5 @@
+{
+  "accuracy": 0.842,
+  "num_parameters": 288746,
+  "gradcam_generated": false
+}

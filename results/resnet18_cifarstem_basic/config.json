@@ -1,0 +1,19 @@
+{
+  "model": "resnet18",
+  "pretrained": true,
+  "cifar_stem": true,
+  "augmentation": "basic",
+  "epochs": 15,
+  "batch_size": 128,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0005,
+  "label_smoothing": 0.1,
+  "optimizer": "AdamW",
+  "scheduler": "CosineAnnealingLR",
+  "seed": 42,
+  "training_samples": 45000,
+  "validation_samples": 5000,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch_version": "2.11.0+cu128"
+}

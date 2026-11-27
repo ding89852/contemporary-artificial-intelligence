@@ -1,0 +1,100 @@
+{
+  "examples": [
+    {
+      "index": 8521,
+      "true": "truck",
+      "predicted": "ship",
+      "confidence": 0.9967041611671448
+    },
+    {
+      "index": 4784,
+      "true": "airplane",
+      "predicted": "ship",
+      "confidence": 0.9931977987289429
+    },
+    {
+      "index": 5511,
+      "true": "cat",
+      "predicted": "frog",
+      "confidence": 0.9913768768310547
+    },
+    {
+      "index": 7892,
+      "true": "automobile",
+      "predicted": "truck",
+      "confidence": 0.9888781905174255
+    },
+    {
+      "index": 2405,
+      "true": "cat",
+      "predicted": "frog",
+      "confidence": 0.9886099100112915
+    },
+    {
+      "index": 5806,
+      "true": "airplane",
+      "predicted": "ship",
+      "confidence": 0.978434681892395
+    },
+    {
+      "index": 7852,
+      "true": "dog",
+      "predicted": "horse",
+      "confidence": 0.9776992797851562
+    },
+    {
+      "index": 8720,
+      "true": "bird",
+      "predicted": "airplane",
+      "confidence": 0.972929835319519
+    },
+    {
+      "index": 7035,
+      "true": "automobile",
+      "predicted": "truck",
+      "confidence": 0.9725349545478821
+    },
+    {
+      "index": 7112,
+      "true": "bird",
+      "predicted": "airplane",
+      "confidence": 0.9713438153266907
+    },
+    {
+      "index": 8723,
+      "true": "dog",
+      "predicted": "horse",
+      "confidence": 0.9698237776756287
+    },
+    {
+      "index": 7311,
+      "true": "automobile",
+      "predicted": "truck",
+      "confidence": 0.969760537147522
+    },
+    {
+      "index": 9227,
+      "true": "automobile",
+      "predicted": "truck",
+      "confidence": 0.9691099524497986
+    },
+    {
+      "index": 5642,
+      "true": "dog",
+      "predicted": "deer",
+      "confidence": 0.9690183997154236
+    },
+    {
+      "index": 665,
+      "true": "ship",
+      "predicted": "airplane",
+      "confidence": 0.9677592515945435
+    },
+    {
+      "index": 8877,
+      "true": "truck",
+      "predicted": "automobile",
+      "confidence": 0.9660177230834961
+    }
+  ]
+}

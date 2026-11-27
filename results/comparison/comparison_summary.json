@@ -1,0 +1,26 @@
+{
+  "Simple CNN": {
+    "test_accuracy": 0.842,
+    "macro_f1": 0.8414112578995245,
+    "num_parameters": 288746,
+    "completed_epochs": 12,
+    "best_val_accuracy": 0.8332,
+    "training_seconds": 327.5551622000203
+  },
+  "ResNet-18 ImageNet stem": {
+    "test_accuracy": 0.8576,
+    "macro_f1": 0.8570615268192234,
+    "num_parameters": 11181642,
+    "completed_epochs": 12,
+    "best_val_accuracy": 0.8548,
+    "training_seconds": 641.9485666999972
+  },
+  "ResNet-18 CIFAR stem": {
+    "test_accuracy": 0.9449,
+    "macro_f1": 0.9448229556290013,
+    "num_parameters": 11173962,
+    "completed_epochs": 15,
+    "best_val_accuracy": 0.949,
+    "training_seconds": 645.7450993999955
+  }
+}

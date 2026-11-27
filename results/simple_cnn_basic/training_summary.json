@@ -1,0 +1,23 @@
+{
+  "best_val_accuracy": 0.8332,
+  "epochs_completed": 12,
+  "training_seconds": 327.7147257000033,
+  "config": {
+    "model": "simple_cnn",
+    "pretrained": false,
+    "augmentation": "basic",
+    "epochs": 12,
+    "batch_size": 128,
+    "learning_rate": 0.0008,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.05,
+    "optimizer": "AdamW",
+    "scheduler": "CosineAnnealingLR",
+    "seed": 42,
+    "training_samples": 45000,
+    "validation_samples": 5000,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch_version": "2.11.0+cu128"
+  }
+}
